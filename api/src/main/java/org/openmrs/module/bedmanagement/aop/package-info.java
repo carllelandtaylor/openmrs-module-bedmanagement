@@ -17,5 +17,8 @@
  * bed patient assignment bpa created by encounter e in visit v, the following should always hold
  * true: bpa.startDatetime <= bpa.endDatetime; e.encounterTime == bpa.startDatetime; bpa.endDatetime
  * <= v.endDatetime;
+ * <p>
+ * It also contains {@link org.openmrs.module.bedmanagement.aop.VisitSaveBedReleaseAdvice}, which
+ * releases a visit's beds when the visit is saved with a stop time.
  */
 package org.openmrs.module.bedmanagement.aop;
